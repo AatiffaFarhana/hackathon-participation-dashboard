@@ -1,10 +1,12 @@
-# hackathon-participation-dashboard
+# Student Hackathon Participation & Performance Dashboard
 
-An interactive Power BI dashboard for exploring student participation and performance across hackathons. The report presents college-wise participation trends and prize distribution, along with team-level wins, technology usage, and hackathon participation.
+An interactive Power BI dashboard for exploring student participation and performance across hackathons. The report presents college-wise participation trends, prize distribution, yearly analysis, team-level wins, and technology usage through interactive visualizations.
 
 ## 1. Project Overview
 
-The **Student Hackathon Participation & Performance Dashboard** is a two-page Power BI report developed to analyze hackathon participation and performance. It helps explore participation across colleges, compare prize money across hackathons, identify yearly trends, and evaluate team-level achievements.
+The **Student Hackathon Participation & Performance Dashboard** is a two-page Power BI dashboard developed to analyze hackathon participation and performance using a generated sample dataset of approximately 1,000 records.
+
+It helps explore participation across colleges, compare prize money across hackathons, identify yearly trends, and evaluate team-level achievements.
 
 The dashboard presents these insights through interactive visualizations, summary cards, and filters.
 
@@ -12,29 +14,31 @@ The dashboard presents these insights through interactive visualizations, summar
 
 The dashboard was developed using the following tools and technologies:
 
-- **Power BI Desktop** – Main platform used to create the dashboard and visualizations.
-- **Microsoft Excel** – Used to prepare and manage the dataset.
+- **Power BI Desktop** – Used to develop the dashboard and visualizations.
+- **Microsoft Excel** – Used to prepare and manage the dataset and document DAX formulas.
 - **Power Query** – Used for data import and preparation.
 - **DAX (Data Analysis Expressions)** – Used to create calculated measures for participation, wins, prize money, and team performance.
-- **File Format** – Power BI report (.pbix) for development and PNG images for dashboard previews.
+- **CSV** – Used as the source dataset.
 
-## 3. Data Source
+## 3. Dataset
 
 The dashboard uses a generated sample dataset containing approximately 1,000 hackathon participation records.
 
-The dataset includes the following attributes:
+The dataset includes the following columns:
 
-- Student Name
-- College Name
-- Hackathon Name
-- Year
-- Team Name
-- Project Title
-- Technology Used
-- Win/Loss Status
-- Prize Money
+| Column Name | Description |
+|---|---|
+| Student Name | Name of the participating student |
+| College Name | College represented by the student |
+| Hackathon Name | Name of the hackathon |
+| Year | Year of participation |
+| Team Name | Name of the participating team |
+| Project Title | Title of the project submitted |
+| Technology Used | Technologies used in the project |
+| Win/Loss Status | Indicates whether the participation resulted in a win or loss |
+| Prize Money (if any) | Prize money associated with the participation, if applicable |
 
-The dataset was prepared for demonstration and dashboard development. Therefore, the visualized figures and insights represent sample-data results rather than verified real-world hackathon statistics.
+The dataset was generated for demonstration and dashboard development. Therefore, the visualized figures and insights represent sample-data results rather than verified real-world hackathon statistics.
 
 ## 4. Dashboard Features & Highlights
 
@@ -87,7 +91,29 @@ This page focuses on team-level participation, wins, technologies, and prize tot
 - How is hackathon participation distributed among teams?
 - How do teams compare in total wins and prize money?
 
-## 5. Insights & Use Cases
+## 5. DAX Measures & Calculations
+
+DAX (Data Analysis Expressions) was used to create measures for calculating key performance indicators and analyzing participation, wins, losses, prize distribution, and team performance.
+
+An Excel file containing the DAX formulas used in the dashboard is included in this repository.
+
+**DAX Measures Implemented:**
+
+- Total Participations
+- Total Wins
+- Total Losses
+- Win Rate
+- Top Performer Team
+- Top Team Participations
+- Top Performance Year
+- Prize Sum
+- Top Prize Money
+- Top College Participation
+- Prize Money Won
+
+These measures support the dashboard's KPI cards, team comparisons, college-wise analysis, and prize-money calculations.
+
+## 6. Insights & Use Cases
 
 The dashboard helps explore the sample data from different perspectives:
 
@@ -101,14 +127,22 @@ These insights can support academic analysis, hackathon reporting, and explorati
 
 Since the dataset is generated, the findings are illustrative and should not be used as evidence of actual institutional or team performance.
 
-## 6. Dashboard Screenshots
+## 7. Repository Contents
 
-Screenshots of both dashboard pages are attached below for reference.
+The repository includes the following resources:
+
+- **DAX Formulas (.xlsx):** Excel file documenting the DAX measures and calculations used in the dashboard.
+- **Dashboard Screenshots (.png):** Visual previews of both dashboard pages.
+- **README.md:** Project overview, technical details, dashboard features, and documentation.
+
+## 8. Dashboard Screenshots
+
+Screenshots of both dashboard pages are provided below for reference.
 
 ### College-wise Performance
 
-![College-wise Performance Dashboard](https://github.com/AatiffaFarhana/hackathon-participation-dashboard/blob/main/Screenshots%20of%20the%20Dashboard/College%20wise%20performance.png)
+![College-wise Performance Dashboard](Screenshots%20of%20the%20Dashboard/College%20wise%20performance.png)
 
 ### Team-wise Performance
 
-![Team-wise Performance Dashboard](https://github.com/AatiffaFarhana/hackathon-participation-dashboard/blob/main/Screenshots%20of%20the%20Dashboard/Team%20wise%20performance.png)
+![Team-wise Performance Dashboard](Screenshots%20of%20the%20Dashboard/Team%20wise%20performance.png)
