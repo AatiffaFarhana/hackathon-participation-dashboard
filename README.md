@@ -107,7 +107,7 @@ Screenshots of both dashboard pages are attached below for reference.
 
 ### College-wise Performance
 
-![College-wise Performance Dashboard]([Screenshots of the Dashboard/College wise performance.png](https://github.com/AatiffaFarhana/hackathon-participation-dashboard/blob/main/Screenshots%20of%20the%20Dashboard/College%20wise%20performance.png)
+![College-wise Performance Dashboard](https://github.com/AatiffaFarhana/hackathon-participation-dashboard/blob/main/Screenshots%20of%20the%20Dashboard/College%20wise%20performance.png)
 
 ### Team-wise Performance
 
