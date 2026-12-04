@@ -107,7 +107,7 @@ Screenshots of both dashboard pages are attached below for reference.
 
 ### College-wise Performance
 
-![College-wise Performance Dashboard]()
+![College-wise Performance Dashboard](Screenshots of the Dashboard/College wise performance.png)
 
 ### Team-wise Performance
 
